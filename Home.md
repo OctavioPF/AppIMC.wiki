@@ -14,6 +14,7 @@ Aquí hay algunas capturas de pantalla de la aplicación:
 ![image](https://github.com/OctavioPF/AppIMC/assets/111895528/fb5abb2b-92da-44ba-b263-84d3122534ae)
 
 ![image](https://github.com/OctavioPF/AppIMC/assets/111895528/4d223f0a-0590-48a4-ad45-26bfc2eb44a9)
+
 ![image](https://github.com/OctavioPF/AppIMC/assets/111895528/0b36559e-55f6-48ad-90a6-936815a82908)
 
 
